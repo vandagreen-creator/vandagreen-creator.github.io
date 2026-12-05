@@ -37,36 +37,22 @@ body {
     background: var(--green);
     color: var(--ivory);
     text-align: center;
-    padding: 55px 24px 0;
+    padding: 30px 24px 0;
 }
 
 .brand {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 22px;
-    color: var(--ivory);
+    display: block;
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto 24px;
     text-decoration: none;
 }
 
-.first-name {
-    font-size: 35px;
-    font-weight: 400;
-    letter-spacing: 0.35em;
-}
-
-.surname {
-    font-family: "Allura", cursive;
-    font-size: 110px;
-    font-weight: 400;
-    line-height: 1.1;
-}
-
-.tagline {
-    font-size: 12px;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    margin: 20px 0 35px;
+.brand-logo {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
 }
 
 /* Navigation */
@@ -245,23 +231,19 @@ footer {
         padding: 35px 16px 0;
     }
 
-    .brand {
-        gap: 10px;
-    }
+  .masthead {
+    padding: 20px 16px 0;
+}
 
-    .first-name {
-        font-size: 22px;
-        letter-spacing: 0.22em;
-    }
+.brand {
+    max-width: 100%;
+    margin: 0 auto 18px;
+}
 
-    .surname {
-        font-size: 68px;
-    }
-
-    .tagline {
-        font-size: 10px;
-        letter-spacing: 0.1em;
-    }
+.brand-logo {
+    width: 100%;
+    height: auto;
+}
 
     nav {
         gap: 18px;
