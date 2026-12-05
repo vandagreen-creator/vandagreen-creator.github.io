@@ -441,3 +441,14 @@ footer {
         letter-spacing: 0.1em;
     }
 }
+/* =====================================
+   RESEARCH PAGE
+   ===================================== */
+
+.research-intro {
+    padding: 65px 0;
+}
+
+.research-intro h1 {
+    max-width: 950px;
+}
