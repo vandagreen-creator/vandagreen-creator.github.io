@@ -1,0 +1,301 @@
+
+/* =====================================
+   VANDA GREEN — WEBSITE DESIGN
+   ===================================== */
+
+:root {
+    --green: #203E35;
+    --gold: #AD9668;
+    --ivory: #F6F3E9;
+    --olive: #626D5F;
+    --sage: #D6DDD1;
+    --ink: #26332D;
+}
+
+/* General layout */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--ivory);
+    color: var(--ink);
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Masthead */
+
+.masthead {
+    background: var(--green);
+    color: var(--ivory);
+    text-align: center;
+    padding: 55px 24px 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    color: var(--ivory);
+    text-decoration: none;
+}
+
+.first-name {
+    font-size: 35px;
+    font-weight: 400;
+    letter-spacing: 0.35em;
+}
+
+.surname {
+    font-family: "Allura", cursive;
+    font-size: 110px;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.tagline {
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin: 20px 0 35px;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 32px;
+    border-top: 1px solid var(--gold);
+    max-width: 1100px;
+    margin: auto;
+    padding: 18px 0;
+}
+
+nav a {
+    color: var(--ivory);
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: 0.04em;
+}
+
+nav a:hover,
+nav a:focus-visible,
+nav a[aria-current="page"] {
+    color: #D9C79F;
+}
+
+/* Typography */
+
+h1, h2, h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 600;
+    color: var(--green);
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    margin: 20px 0;
+}
+
+h2 {
+    font-size: clamp(34px, 4vw, 49px);
+    margin: 14px 0 20px;
+}
+
+h3 {
+    font-size: 29px;
+    margin: 10px 0;
+}
+
+.eyebrow {
+    color: var(--olive);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.gold-rule {
+    width: 55px;
+    height: 1px;
+    background: var(--gold);
+    margin: 28px auto;
+}
+
+/* Main content */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 40px;
+}
+
+section {
+    padding: 55px 0;
+    border-bottom: 1px solid var(--gold);
+}
+
+.intro {
+    text-align: center;
+    padding: 75px 0;
+}
+
+.intro-text {
+    max-width: 650px;
+    margin: auto;
+    color: var(--olive);
+    font-size: 20px;
+}
+
+.lead {
+    font-size: 22px;
+    color: var(--olive);
+    max-width: 760px;
+}
+
+/* Research statistics */
+
+.research-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 35px 0;
+}
+
+.stat {
+    background: var(--sage);
+    text-align: center;
+    padding: 25px 12px;
+}
+
+.stat strong {
+    display: block;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 54px;
+    color: var(--green);
+    line-height: 1.1;
+}
+
+.stat span {
+    display: block;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+.publication,
+.status {
+    font-size: 15px;
+    color: var(--olive);
+}
+
+/* Areas of interest */
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.interest-grid article {
+    border: 1px solid var(--sage);
+    padding: 28px;
+}
+
+.number {
+    color: var(--olive);
+    font-size: 13px;
+    letter-spacing: 0.1em;
+}
+
+/* Footer */
+
+footer {
+    background: var(--green);
+    color: var(--ivory);
+    text-align: center;
+    padding: 40px 24px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+.footer-name {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 30px;
+    margin: 0;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .masthead {
+        padding: 35px 16px 0;
+    }
+
+    .brand {
+        gap: 10px;
+    }
+
+    .first-name {
+        font-size: 22px;
+        letter-spacing: 0.22em;
+    }
+
+    .surname {
+        font-size: 68px;
+    }
+
+    .tagline {
+        font-size: 10px;
+        letter-spacing: 0.1em;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    main {
+        padding: 0 22px;
+    }
+
+    section {
+        padding: 38px 0;
+    }
+
+    .intro {
+        padding: 50px 0;
+    }
+
+    .interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .research-stats {
+        gap: 8px;
+    }
+
+    .stat {
+        padding: 18px 5px;
+    }
+
+    .stat strong {
+        font-size: 38px;
+    }
+
+    .stat span {
+        font-size: 12px;
+    }
+}
