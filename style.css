@@ -511,6 +511,25 @@ footer {
 .breadcrumb { font-size: .9375rem; letter-spacing: .04em; }
 .breadcrumb a { font-size: inherit; letter-spacing: inherit; }
 .breadcrumb a, .page-links a { color: var(--green); text-decoration: underline; }
+.masthead:not(.masthead-home) { padding-top: 10px; }
+.masthead:not(.masthead-home) .brand {
+    max-width: min(310px, 78vw);
+    margin-bottom: 8px;
+}
+.masthead nav { padding-block: 3px; }
+.masthead nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: .4rem;
+}
+.eyebrow, .professional-descriptor { font-size: .875rem; }
+.research-table summary { min-height: 44px; padding-block: 9px; }
+
+@media (max-width: 600px) {
+    .masthead nav { gap: .15rem .55rem; }
+    .masthead:not(.masthead-home) .brand { max-width: min(230px, 72vw); }
+}
 .results-table th, .results-table td { text-align: left; padding: .5rem; border-bottom: 1px solid var(--sage); }
 #detector-results details { padding: .6rem 0; border-bottom: 1px solid var(--sage); }
 #detector-results summary { cursor: pointer; color: var(--green); }
