@@ -493,6 +493,9 @@ footer {
 .research-table summary { cursor: pointer; font-weight: 600; }
 .research-figure { margin: 2rem auto; max-width: 580px; }
 .research-figure img { display: block; width: 100%; height: auto; }
+.detector-video { max-width: 820px; margin: 1.5rem 0; }
+.detector-video video { display: block; width: 100%; height: auto; background: var(--green); }
+.detector-video figcaption { margin-top: .6rem; color: var(--olive); font-size: .95rem; }
 .research-figure figcaption { margin-top: .6rem; color: var(--olive); font-size: .95rem; }
 .executive-intro { max-width: 650px; margin: 1.25rem auto 0; }
 .masthead nav a[aria-current] {

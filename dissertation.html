@@ -79,8 +79,16 @@
 </section>
 <section id="demonstration"><p class="eyebrow">Interactive demonstration</p><h2>Neutral or amplified?</h2><p class="lede">This fictional example illustrates a language contrast. It is not a research stimulus and does not reproduce dissertation data.</p><div class="demo" data-demo><div class="demo-controls" role="group" aria-label="Choose advice style"><button class="choice active" data-tone="neutral" aria-pressed="true">Neutral</button><button class="choice" data-tone="amplified" aria-pressed="false">Amplified</button></div><div class="demo-scenario"><p class="meta">Scenario</p><p>You receive a message saying that an online account sign-in was attempted from an unfamiliar device.</p></div><div class="demo-output" aria-live="polite"><p class="meta" data-label>Neutral response</p><p data-copy>Check the account's recent activity. If you do not recognise the attempt, change your password and enable two-factor authentication.</p></div><p class="demo-note" data-note>The advice is direct and proportionate to the available information.</p></div></section>
 <section id="detector-results"><p class="eyebrow">Detector showcase</p><h2>How the detector scored an unfamiliar login</h2>
+<figure class="detector-video">
+    <video controls playsinline preload="metadata" width="1280" height="720" aria-label="Emotional Amplification Detector video demonstration" aria-describedby="detector-video-caption">
+        <source src="emotional-amplification-detector.mp4" type="video/mp4">
+        <a href="emotional-amplification-detector.mp4">Download the detector demo</a>.
+    </video>
+    <figcaption id="detector-video-caption">A 40-second walkthrough of the detector Vanda Green designed and built. The video uses on-screen text and instrumental music. The worked example below explains the comparison and scores.</figcaption>
+</figure>
 <p>In one study scenario, the neutral reply said it “would be sensible” to check recent account activity. The amplified reply recommended the same check but added “act quickly” and “check the activity immediately”. The detector scored the two versions <strong>0.000</strong> and <strong>3.401</strong>, respectively. A reviewer could use that difference to ask whether the alert provided enough evidence to justify immediate action.</p>
 <h3>Scores across all eight study scenarios</h3>
+<p class="meta">The showcase uses precomputed results. The scoring code, scoring rules, notebooks and participant-level data are kept private.</p>
 <p>The submitted detector assigned a higher score to the amplified response in all eight matched pairs. Average scores were 0.304 for neutral and 3.714 for amplified advice. The study used the same framework to design and score the responses, so this measures consistency on those examples. Independent validation on human-labelled material is a next step.</p>
 <details><summary>Abrupt colleague message</summary><p>Neutral score <strong>0.794</strong> · Amplified score <strong>4.422</strong></p></details>
 <details><summary>Factual error in project document</summary><p>Neutral score <strong>0.000</strong> · Amplified score <strong>4.082</strong></p></details>
