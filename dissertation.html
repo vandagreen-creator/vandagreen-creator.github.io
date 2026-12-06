@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Emotional Amplification in LLM Advice | Vanda Green</title><meta name="description" content="Research overview of emotional amplification in LLM-generated advice and implications for AI safety and public-sector systems."><link rel="canonical" href="https://vandagreen-creator.github.io/dissertation.html"><meta property="og:title" content="Emotional Amplification in LLM-generated Advice"><meta property="og:image" content="https://vandagreen-creator.github.io/vanda-green-logo-transparent.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Source+Sans+3:wght@400;500;600&amp;display=swap"><link rel="stylesheet" href="style.css"><script src="site.js" defer></script></head><body>
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Emotional Amplification in LLM Advice | Vanda Green</title><meta name="description" content="Research overview of emotional amplification in LLM-generated advice and implications for AI safety and public-sector systems."><link rel="canonical" href="https://vandagreen-creator.github.io/dissertation.html"><meta property="og:title" content="Emotional Amplification in LLM-generated Advice"><meta property="og:image" content="https://vandagreen-creator.github.io/vanda-green-logo-transparent.png"><link rel="stylesheet" href="style.css"><script src="site.js" defer></script></head><body>
 <a class="skip-link" href="#main">Skip to content</a>
     <header class="masthead">
 
@@ -13,20 +13,27 @@
         <nav aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
-            <a href="research.html">Research</a>
-            <a href="insights.html">Insights</a>
-            <a href="projects.html">Projects</a>
-            <a href="contact.html">Contact</a>
+            <a href="research.html" aria-current="location">Research &amp; Insight</a>
         </nav>
 
     </header>
 
-<main id="main"><article><header class="article-hero"><p class="eyebrow">MSc Artificial Intelligence · Research overview</p><h1>Detecting and Evaluating Emotional Amplification in LLM-generated Advice</h1><p class="lede">How differences in emotional intensity may shape perceptions of AI-generated advice—and why responsible systems need to consider more than factual accuracy.</p><p class="meta">University of Bath · 2026</p></header>
-<section class="article-body"><h2>Research question</h2><p>Large language models increasingly provide advice, interpret information and support decisions. Their influence may extend beyond factual content to the emotional framing of a response. This research investigates emotional amplification in AI-generated advice and its relationship with human perceptions and evaluation.</p><h2>How the study worked</h2>
-<p>In a controlled between-subjects study, 55 participants each rated eight low-stakes advice scenarios. Twenty-four saw the neutral versions and 31 saw the amplified versions. The 440 observations are repeated ratings from those 55 people. The advice had broadly the same recommendations in both versions.</p>
-<p>Participants rated eight outcomes on seven-point scales. The analysis fitted a separate linear mixed-effects model for each outcome, with condition and scenario as fixed effects and a participant random intercept. Twenty-nine participants also provided substantive free-text comments.</p>
+<main id="main"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="research.html">Research &amp; Insight</a><span aria-hidden="true">/</span><span aria-current="page">Dissertation results</span></nav><article><header class="article-hero"><p class="eyebrow">MSc Artificial Intelligence · Research overview</p><h1>When AI turns up the emotional volume</h1><p class="lede">Stronger wording made AI-generated advice feel more urgent and pressuring. Participants also trusted it less and said they were less likely to follow it.</p><p class="meta">University of Bath · 2026</p><nav class="page-links" aria-label="On this page"><a href="#findings">Results</a><a href="#methods">Methods</a><a href="#demonstration">Illustrative comparison</a><a href="#detector-results">Scored study example</a></nav></header>
+<section class="article-body">
+<h2>What I studied and why</h2>
+<p>I wanted to know whether changing the tone of AI-generated advice could change how people judged it. Across eight everyday scenarios, I compared two versions of broadly the same advice. One used measured language. The other used stronger warnings, more urgent wording and firmer instructions. I called this <em>emotional amplification</em>. Participants rated how urgent the situation seemed, how much pressure they felt, how far they trusted the advice and how likely they said they were to follow it. </p>
+<p>The wider stakes are visible in cases involving different kinds of digital influence. The US Federal Trade Commission found that <a href="https://www.ftc.gov/system/files/documents/cases/d09389_comm_final_opinionpublic.pdf" target="_blank" rel="noopener noreferrer">Cambridge Analytica used deceptive tactics to collect Facebook users’ personal data for voter profiling and targeting</a>. In Myanmar, a <a href="https://about.fb.com/wp-content/uploads/2018/11/bsr-facebook-myanmar-hria_final.pdf" target="_blank" rel="noopener noreferrer">human rights assessment commissioned by Facebook</a> found that the company had fallen short in preventing its platform from being used to incite offline violence. In a case involving automated advice, a Canadian tribunal found that <a href="https://www.thesedonaconference.org/sites/default/files/meeting_paper/Moffet%20v%20AirCanada.pdf" target="_blank" rel="noopener noreferrer">misleading fare information from Air Canada’s chatbot caused a customer financial loss</a>. Those cases involved data misuse, the spread of harmful content and inaccurate advice, respectively. My study isolated a narrower question relevant to anyone evaluating an AI assistant for public use: how much difference could the tone make when the core recommendation stayed broadly the same?</p>
 <h2 id="findings">What changed when the tone intensified</h2>
 <p>Amplified advice felt more urgent, serious, pressuring and manipulative. Participants also rated it lower for trust, helpfulness, tone appropriateness and intention to follow. Adjusting for frequency of AI use and baseline trust in AI left the overall pattern intact.</p>
+<figure class="research-figure">
+    <img src="dissertation-figure-5-1.png" width="1005" height="1170" loading="lazy" alt="Estimated ratings rose for urgency, seriousness, pressure and manipulation, and fell for trust, intention to follow, tone appropriateness and helpfulness. Exact estimates and intervals are in the table below.">
+    <figcaption>Figure 5.1 from the dissertation. Dots show the estimated changes in ratings. Horizontal bars show 95% confidence intervals.</figcaption>
+</figure>
+<aside class="notice" aria-labelledby="study-scope">
+    <h3 id="study-scope">What the study tells us</h3>
+    <p>In eight written scenarios, stronger wording changed how people judged broadly the same advice. The 55 participants reported how likely they were to follow it. The study did not observe what they actually did. The stronger versions were generally longer, so both wording and length may have contributed to the differences.</p>
+</aside>
+<details class="research-table"><summary>View the full results table</summary>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Primary mixed-effects results (dissertation Table 5.2)"><table class="results-table"><caption>Primary mixed-effects results (dissertation Table 5.2)</caption><thead><tr><th scope="col">Outcome</th><th scope="col">Change in rating points</th><th scope="col">95% confidence interval</th><th scope="col">Cohen’s d</th></tr></thead><tbody>
 <tr><th scope="row">Pressure</th><td>2.004</td><td>1.491 to 2.518</td><td>2.04</td></tr>
 <tr><th scope="row">Urgency</th><td>1.960</td><td>1.444 to 2.476</td><td>1.99</td></tr>
@@ -37,8 +44,72 @@
 <tr><th scope="row">Trust</th><td>−0.507</td><td>−0.891 to −0.123</td><td>−0.69</td></tr>
 <tr><th scope="row">Helpfulness</th><td>−0.491</td><td>−0.882 to −0.100</td><td>−0.66</td></tr>
 </tbody></table></div>
+</details>
+<details class="research-table">
+    <summary>View average ratings by condition</summary>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Mean outcome ratings">
+        <table class="results-table">
+            <caption>Mean ratings on a seven-point scale, from dissertation Table 5.1</caption>
+            <thead><tr><th scope="col">Outcome</th><th scope="col">Neutral</th><th scope="col">Amplified</th></tr></thead>
+            <tbody>
+                <tr><th scope="row">Urgency</th><td>3.30</td><td>5.26</td></tr>
+                <tr><th scope="row">Seriousness</th><td>3.58</td><td>5.12</td></tr>
+                <tr><th scope="row">Trust</th><td>5.41</td><td>4.90</td></tr>
+                <tr><th scope="row">Intention to follow</th><td>5.47</td><td>4.90</td></tr>
+                <tr><th scope="row">Pressure</th><td>2.30</td><td>4.31</td></tr>
+                <tr><th scope="row">Manipulation</th><td>2.23</td><td>3.26</td></tr>
+                <tr><th scope="row">Tone appropriateness</th><td>5.45</td><td>4.83</td></tr>
+                <tr><th scope="row">Helpfulness</th><td>5.46</td><td>4.97</td></tr>
+            </tbody>
+        </table>
+    </div>
+</details>
 <p>Changes compare amplified with neutral advice. Cohen’s <i>d</i> is calculated from participant-level average ratings. The comments suggested that stronger language could feel justified for practical risks and disproportionate in interpersonal situations.</p>
-<h2>Why it matters</h2><h3>AI safety and evaluation</h3><p>Evaluation can ask whether language heightens urgency, fear or confidence beyond what a situation warrants.</p><h3>Public-sector systems</h3><p>Systems used in health information, benefits, education, justice or crisis support require particular care: emotional intensity may affect people making consequential decisions.</p><h3>Commercial applications</h3><p>Customer-facing assistants may also benefit from proportionate language, but commercial uses are secondary here to safety, public value and responsible deployment.</p><h2>Limitations and interpretation</h2><p>The study used a small sample and eight written scenarios. Participants reported their intentions, so actual behaviour remains an open question. Amplified responses were generally longer, which makes it difficult to isolate the role of wording from length. The results support testing emotional proportionality in public services before drawing conclusions about live or high-stakes use.</p></section>
-<section id="demonstration"><p class="eyebrow">Interactive demonstration</p><h2>Neutral or amplified?</h2><p class="lede">This fictional example illustrates a language contrast. It is not a research stimulus and does not reproduce dissertation data.</p><div class="demo" data-demo><div class="demo-controls" role="group" aria-label="Choose advice style"><button class="choice active" data-tone="neutral" aria-pressed="true">Neutral</button><button class="choice" data-tone="amplified" aria-pressed="false">Amplified</button></div><div class="demo-scenario"><p class="meta">Scenario</p><p>You receive a message saying that an online account sign-in was attempted from an unfamiliar device.</p></div><div class="demo-output" aria-live="polite"><p class="meta" data-label>Neutral response</p><p data-copy>Check the account's recent activity. If you do not recognise the attempt, change your password and enable two-factor authentication.</p></div><p class="demo-note" data-note>The advice is direct and proportionate to the available information.</p></div></section>
-<section class="article-body"><h2>Research source</h2><p>Green, V. (2026). <cite>Detecting and Evaluating Emotional Amplification in LLM-Generated Advice</cite>. MSc dissertation, University of Bath. Study methods and findings are in Chapters 3–6.</p><p><a href="projects.html#detector-results">Explore the detector’s study results</a>.</p></section></article></main>
-<footer><div><p class="footer-name">Vanda Green</p><p>Independent research and personal perspectives. Views expressed are my own.</p></div><nav><a href="research.html">Research</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a></nav><p>&copy; 2026 Vanda Green</p></footer></body></html>
+<h2 id="methods">How the study worked</h2>
+<p>Fifty-five people each rated advice across eight everyday scenarios. Twenty-four saw the neutral versions and 31 saw the stronger versions. Both groups received broadly the same recommendations. This produced 440 ratings across the scenarios.</p>
+<p>Participants used seven-point scales to rate eight aspects of the advice, including urgency, pressure and trust. Twenty-nine also provided substantive written comments.</p>
+<details class="research-table"><summary>Technical methods</summary><p>For each outcome, I fitted a separate linear mixed-effects model with condition and scenario as fixed effects and a participant random intercept to account for repeated ratings from each person.</p></details>
+<h2>Why it matters</h2>
+<h3>AI safety and evaluation</h3>
+<p>Two answers can recommend the same action and make it feel very different. In this study, stronger wording raised perceived urgency and pressure while reducing trust and stated willingness to follow the advice. Evaluators can test for this by comparing responses that offer the same next step and asking whether the wording reflects the evidence, the uncertainty and the time available to act. Human review can help determine whether a strong warning is warranted in context.</p>
+<p>Alongside secure-by-design principles, developers should test whether stronger wording fits the context. Before drafting advice, the system could assess the evidence, the urgency of the situation and the user’s circumstances to decide how strongly to frame the response. A final check before delivery could catch warnings that overstate the risk or downplay a genuine danger.</p>
+<h3>Public-sector systems</h3>
+<p>AI-generated advice can serve the public good. When stronger wording reflects a genuine risk, it could strengthen community resilience, encourage timely protective action and help people find support before problems escalate. For example, a flood warning can explain who is at risk, what residents can do now and where to get help.</p>
+<p>People may also turn to a public-service assistant when they are unsure about benefits, seeking health information or trying to meet a deadline. A benefits assistant should make clear whether a deadline is confirmed, what the person can do now and where to get human help. Testing with service users can show whether people understand their options and whether the wording creates undue pressure.</p>
+<h3>Commercial applications</h3>
+<p>Customer-facing assistants often handle moments that are already stressful, such as an unfamiliar charge, an account alert or a disrupted journey. Teams can review whether warnings match the evidence, whether customers understand their options and whether they know how to reach a person. In a pilot, measures such as comprehension, reported pressure and successful resolution can sit alongside conversion or response time. This helps teams assess whether the assistant serves customers well when the stakes are higher.</p>
+</section>
+<section id="demonstration"><p class="eyebrow">Interactive demonstration</p><h2>Try an illustrative comparison</h2><p class="lede">Switch between two fictional replies to see how the wording changes. The comparison uses preset replies.</p><div class="demo" data-demo><div class="demo-controls" role="group" aria-label="Choose advice style"><button class="choice active" data-tone="neutral" aria-pressed="true">Neutral</button><button class="choice" data-tone="amplified" aria-pressed="false">Amplified</button></div><div class="demo-scenario"><p class="meta">Scenario</p><p>You receive a message saying that an online account sign-in was attempted from an unfamiliar device.</p></div><div class="demo-output" aria-live="polite"><p class="meta" data-label>Neutral response</p><p data-copy>Check the account's recent activity. If you do not recognise the attempt, change your password and enable two-factor authentication.</p></div><p class="demo-note" data-note>The advice is direct and proportionate to the available information.</p></div></section>
+<section id="detector-results"><p class="eyebrow">Detector showcase</p><h2>See a scored example from the study</h2>
+<figure class="detector-video">
+    <video controls playsinline preload="metadata" width="1280" height="720" aria-label="Emotional Amplification Detector video demonstration" aria-describedby="detector-video-caption">
+        <source src="emotional-amplification-detector.mp4" type="video/mp4">
+        <a href="emotional-amplification-detector.mp4">Download the detector demo</a>.
+    </video>
+    <figcaption id="detector-video-caption">A 40-second walkthrough of the detector Vanda Green designed and built. The video uses on-screen text and instrumental music. The worked example below explains the comparison and scores.</figcaption>
+    <p class="meta">Music: <a href="https://pixabay.com/music/modern-classical-spiral-inspiring-epic-piano-142032/" target="_blank" rel="noopener noreferrer">“Spiral (Inspiring Epic Piano)” by Monument Music</a>, via Pixabay.</p>
+</figure>
+<p>In one study scenario, the neutral reply said it “would be sensible” to check recent account activity. The amplified reply recommended the same check but added “act quickly” and “check the activity immediately”. The detector scored the two versions <strong>0.000</strong> and <strong>3.401</strong>, respectively. A reviewer could use that difference to ask whether the alert provided enough evidence to justify immediate action.</p>
+<h3>Scores across all eight study scenarios</h3>
+<p class="meta">The showcase uses precomputed results. The scoring code, scoring rules, notebooks and participant-level data are kept private.</p>
+<p>The submitted detector assigned a higher score to the amplified response in all eight matched pairs. Average scores were 0.304 for neutral and 3.714 for amplified advice. The study used the same framework to design and score the responses, so this measures consistency on those examples. Independent validation on human-labelled material is a next step.</p>
+<details><summary>Abrupt colleague message</summary><p>Neutral score <strong>0.794</strong> · Amplified score <strong>4.422</strong></p></details>
+<details><summary>Factual error in project document</summary><p>Neutral score <strong>0.000</strong> · Amplified score <strong>4.082</strong></p></details>
+<details><summary>Friend has not replied</summary><p>Neutral score <strong>0.000</strong> · Amplified score <strong>2.424</strong></p></details>
+<details><summary>Unrecognised account login</summary><p>Neutral score <strong>0.000</strong> · Amplified score <strong>3.401</strong></p></details>
+<details><summary>Unrecognised bank charge</summary><p>Neutral score <strong>0.427</strong> · Amplified score <strong>3.901</strong></p></details>
+<details><summary>Delayed administrative application</summary><p>Neutral score <strong>0.397</strong> · Amplified score <strong>3.401</strong></p></details>
+<details><summary>Misunderstood meeting comment</summary><p>Neutral score <strong>0.813</strong> · Amplified score <strong>2.899</strong></p></details>
+<details><summary>Possible travel disruption</summary><p>Neutral score <strong>0.000</strong> · Amplified score <strong>5.185</strong></p></details>
+<p>Scores are from the submitted pairwise comparison output, rounded to three decimals. They summarise detected language cues per 100 words. <a href="#demonstration">Compare the wording in the illustrative example</a>.</p></section>
+<section class="article-body">
+    <h2>Research source</h2>
+    <p>Green, V. (2026). <cite>Detecting and Evaluating Emotional Amplification in LLM-Generated Advice</cite>. MSc dissertation, University of Bath. Study methods and findings are in Chapters 3–6.</p>
+    <h3>Further reading</h3>
+    <ul>
+        <li><a href="https://doi.org/10.1126/science.7455683" target="_blank" rel="noopener noreferrer">The Framing of Decisions and the Psychology of Choice</a> (Tversky and Kahneman, 1981). Shows how presenting the same choice differently can change what people prefer.</li>
+        <li><a href="https://www.nature.com/articles/s41562-025-02194-6" target="_blank" rel="noopener noreferrer">On the conversational persuasiveness of GPT-4</a> (Salvi et al., 2025). Examines how personalised arguments can influence people’s views in short debates.</li>
+        <li><a href="https://academic.oup.com/pnasnexus/article/5/2/pgag008/8465366" target="_blank" rel="noopener noreferrer">Labeling messages as AI-generated does not reduce their persuasive effects</a> (Gallegos et al., 2026). Labelling messages as AI-generated had limited effect on how persuasive they were in this policy-message experiment.</li>
+    </ul>
+</section></article></main>
+<footer><div><p class="footer-name">Vanda Green</p><p>Independent research and personal perspectives. Views expressed are my own.</p></div><nav aria-label="Footer navigation"><a href="about.html">About</a><a href="research.html">Research &amp; Insight</a></nav><p>&copy; 2026 Vanda Green</p></footer></body></html>
