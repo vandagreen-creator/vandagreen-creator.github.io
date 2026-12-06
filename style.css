@@ -452,3 +452,55 @@ footer {
 .research-intro h1 {
     max-width: 950px;
 }
+
+/* Shared accessibility and new research pages */
+
+.skip-link {
+    position: absolute;
+    top: -5rem;
+    left: 1rem;
+    z-index: 10;
+    padding: .5rem 1rem;
+    background: var(--ivory);
+    color: var(--green);
+}
+
+.skip-link:focus { top: 1rem; }
+:focus-visible { outline: 3px solid #92621a; outline-offset: 4px; }
+.masthead :focus-visible, footer :focus-visible { outline-color: var(--ivory); }
+
+.page-hero, .article-hero { padding-top: 55px; }
+.article-hero { border-bottom: 1px solid var(--gold); padding-bottom: 36px; }
+.article-body, .narrow { max-width: 760px; }
+.article-body { margin-inline: auto; }
+.lede { font-size: 1.25rem; color: var(--olive); max-width: 68ch; }
+.meta { color: var(--olive); font-size: .95rem; font-weight: 600; }
+.split, .feature, .cards { display: grid; gap: 24px; }
+.split, .feature, .cards.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cards.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cards article { border: 1px solid var(--sage); padding: 24px; }
+.timeline article { padding: 16px 0; border-top: 1px solid var(--sage); }
+.notice, .demo { padding: 1rem; background: var(--sage); }
+.notice { border-left: 4px solid var(--gold); }
+.demo { max-width: 48rem; }
+.table-scroll { overflow-x: auto; }
+.results-table { width: 100%; border-collapse: collapse; }
+.results-table caption { text-align: left; font-weight: 600; }
+.results-table th, .results-table td { text-align: left; padding: .5rem; border-bottom: 1px solid var(--sage); }
+#detector-results details { padding: .6rem 0; border-bottom: 1px solid var(--sage); }
+#detector-results summary { cursor: pointer; color: var(--green); }
+.demo-controls { display: flex; flex-wrap: wrap; gap: .5rem; }
+.choice { font: inherit; color: var(--green); background: var(--ivory); border: 1px solid var(--green); padding: .5rem 1rem; cursor: pointer; }
+.choice.active, .button { color: var(--ivory); background: var(--green); }
+.button { display: inline-block; padding: .6rem 1rem; }
+main a:not(.button):not(.button-link) { color: var(--green); text-underline-offset: .2em; }
+footer a { color: var(--ivory); }
+
+@media (max-width: 720px) {
+    .split, .feature, .cards.two, .cards.three { grid-template-columns: 1fr; }
+    h1, h2 { overflow-wrap: anywhere; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
