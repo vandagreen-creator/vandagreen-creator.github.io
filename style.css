@@ -508,6 +508,8 @@ footer {
     border: 0;
     gap: .75rem;
 }
+.breadcrumb { font-size: .9375rem; letter-spacing: .04em; }
+.breadcrumb a { font-size: inherit; letter-spacing: inherit; }
 .breadcrumb a, .page-links a { color: var(--green); text-decoration: underline; }
 .results-table th, .results-table td { text-align: left; padding: .5rem; border-bottom: 1px solid var(--sage); }
 #detector-results details { padding: .6rem 0; border-bottom: 1px solid var(--sage); }
