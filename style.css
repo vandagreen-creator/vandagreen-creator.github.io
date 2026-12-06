@@ -486,6 +486,25 @@ footer {
 .table-scroll { overflow-x: auto; }
 .results-table { width: 100%; border-collapse: collapse; }
 .results-table caption { text-align: left; font-weight: 600; }
+.results-table thead { background: var(--green); color: var(--ivory); }
+.results-table tbody tr:nth-child(even) { background: var(--sage); }
+.research-table { margin: 1.5rem 0; }
+.research-table summary { cursor: pointer; font-weight: 600; }
+.research-figure { margin: 2rem auto; max-width: 580px; }
+.research-figure img { display: block; width: 100%; height: auto; }
+.research-figure figcaption { margin-top: .6rem; color: var(--olive); font-size: .95rem; }
+.executive-intro { max-width: 650px; margin: 1.25rem auto 0; }
+.masthead nav a[aria-current] {
+    color: #D9C79F;
+    text-decoration: underline;
+    text-underline-offset: .4em;
+}
+.breadcrumb, .page-links {
+    justify-content: flex-start;
+    border: 0;
+    gap: .75rem;
+}
+.breadcrumb a, .page-links a { color: var(--green); text-decoration: underline; }
 .results-table th, .results-table td { text-align: left; padding: .5rem; border-bottom: 1px solid var(--sage); }
 #detector-results details { padding: .6rem 0; border-bottom: 1px solid var(--sage); }
 #detector-results summary { cursor: pointer; color: var(--green); }

@@ -13,20 +13,19 @@
         <nav aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
-            <a href="research.html">Research</a>
-            <a href="insights.html">Insights</a>
-            <a href="projects.html">Projects</a>
-            <a href="contact.html">Contact</a>
+            <a href="research.html" aria-current="location">Research</a>
         </nav>
 
     </header>
 
-<main id="main"><article><header class="article-hero"><p class="eyebrow">MSc Artificial Intelligence · Research overview</p><h1>Detecting and Evaluating Emotional Amplification in LLM-generated Advice</h1><p class="lede">How differences in emotional intensity may shape perceptions of AI-generated advice—and why responsible systems need to consider more than factual accuracy.</p><p class="meta">University of Bath · 2026</p></header>
-<section class="article-body"><h2>Research question</h2><p>Large language models increasingly provide advice, interpret information and support decisions. Their influence may extend beyond factual content to the emotional framing of a response. This research investigates emotional amplification in AI-generated advice and its relationship with human perceptions and evaluation.</p><h2>How the study worked</h2>
-<p>In a controlled between-subjects study, 55 participants each rated eight low-stakes advice scenarios. Twenty-four saw the neutral versions and 31 saw the amplified versions. The 440 observations are repeated ratings from those 55 people. The advice had broadly the same recommendations in both versions.</p>
-<p>Participants rated eight outcomes on seven-point scales. The analysis fitted a separate linear mixed-effects model for each outcome, with condition and scenario as fixed effects and a participant random intercept. Twenty-nine participants also provided substantive free-text comments.</p>
-<h2 id="findings">What changed when the tone intensified</h2>
+<main id="main"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="research.html">Research</a><span aria-hidden="true">/</span><span aria-current="page">Dissertation results</span></nav><article><header class="article-hero"><p class="eyebrow">MSc Artificial Intelligence · Research overview</p><h1>Detecting and Evaluating Emotional Amplification in LLM-generated Advice</h1><p class="lede">How differences in emotional intensity may shape perceptions of AI-generated advice—and why responsible systems need to consider more than factual accuracy.</p><p class="meta">University of Bath · 2026</p><nav class="page-links" aria-label="On this page"><a href="#findings">Results</a><a href="#methods">Methods</a><a href="#demonstration">Advice comparison</a><a href="#detector-results">Detector</a></nav></header>
+<section class="article-body"><h2 id="findings">What changed when the tone intensified</h2>
 <p>Amplified advice felt more urgent, serious, pressuring and manipulative. Participants also rated it lower for trust, helpfulness, tone appropriateness and intention to follow. Adjusting for frequency of AI use and baseline trust in AI left the overall pattern intact.</p>
+<figure class="research-figure">
+    <img src="dissertation-figure-5-1.png" width="1005" height="1170" loading="lazy" alt="Estimated ratings rose for urgency, seriousness, pressure and manipulation, and fell for trust, intention to follow, tone appropriateness and helpfulness. Exact estimates and intervals are in the table below.">
+    <figcaption>Figure 5.1 from the dissertation. Dots show the estimated changes in ratings. Horizontal bars show 95% confidence intervals.</figcaption>
+</figure>
+<details class="research-table"><summary>View the full results table</summary>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Primary mixed-effects results (dissertation Table 5.2)"><table class="results-table"><caption>Primary mixed-effects results (dissertation Table 5.2)</caption><thead><tr><th scope="col">Outcome</th><th scope="col">Change in rating points</th><th scope="col">95% confidence interval</th><th scope="col">Cohen’s d</th></tr></thead><tbody>
 <tr><th scope="row">Pressure</th><td>2.004</td><td>1.491 to 2.518</td><td>2.04</td></tr>
 <tr><th scope="row">Urgency</th><td>1.960</td><td>1.444 to 2.476</td><td>1.99</td></tr>
@@ -37,8 +36,42 @@
 <tr><th scope="row">Trust</th><td>−0.507</td><td>−0.891 to −0.123</td><td>−0.69</td></tr>
 <tr><th scope="row">Helpfulness</th><td>−0.491</td><td>−0.882 to −0.100</td><td>−0.66</td></tr>
 </tbody></table></div>
+</details>
+<details class="research-table">
+    <summary>View average ratings by condition</summary>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Mean outcome ratings">
+        <table class="results-table">
+            <caption>Mean ratings on a seven-point scale, from dissertation Table 5.1</caption>
+            <thead><tr><th scope="col">Outcome</th><th scope="col">Neutral</th><th scope="col">Amplified</th></tr></thead>
+            <tbody>
+                <tr><th scope="row">Urgency</th><td>3.30</td><td>5.26</td></tr>
+                <tr><th scope="row">Seriousness</th><td>3.58</td><td>5.12</td></tr>
+                <tr><th scope="row">Trust</th><td>5.41</td><td>4.90</td></tr>
+                <tr><th scope="row">Intention to follow</th><td>5.47</td><td>4.90</td></tr>
+                <tr><th scope="row">Pressure</th><td>2.30</td><td>4.31</td></tr>
+                <tr><th scope="row">Manipulation</th><td>2.23</td><td>3.26</td></tr>
+                <tr><th scope="row">Tone appropriateness</th><td>5.45</td><td>4.83</td></tr>
+                <tr><th scope="row">Helpfulness</th><td>5.46</td><td>4.97</td></tr>
+            </tbody>
+        </table>
+    </div>
+</details>
 <p>Changes compare amplified with neutral advice. Cohen’s <i>d</i> is calculated from participant-level average ratings. The comments suggested that stronger language could feel justified for practical risks and disproportionate in interpersonal situations.</p>
+<h2>Research question</h2><p>Large language models increasingly provide advice, interpret information and support decisions. Their influence may extend beyond factual content to the emotional framing of a response. This research investigates emotional amplification in AI-generated advice and its relationship with human perceptions and evaluation.</p><h2 id="methods">How the study worked</h2>
+<p>In a controlled between-subjects study, 55 participants each rated eight low-stakes advice scenarios. Twenty-four saw the neutral versions and 31 saw the amplified versions. The 440 observations are repeated ratings from those 55 people. The advice had broadly the same recommendations in both versions.</p>
+<p>Participants rated eight outcomes on seven-point scales. The analysis fitted a separate linear mixed-effects model for each outcome, with condition and scenario as fixed effects and a participant random intercept. Twenty-nine participants also provided substantive free-text comments.</p>
 <h2>Why it matters</h2><h3>AI safety and evaluation</h3><p>Evaluation can ask whether language heightens urgency, fear or confidence beyond what a situation warrants.</p><h3>Public-sector systems</h3><p>Systems used in health information, benefits, education, justice or crisis support require particular care: emotional intensity may affect people making consequential decisions.</p><h3>Commercial applications</h3><p>Customer-facing assistants may also benefit from proportionate language, but commercial uses are secondary here to safety, public value and responsible deployment.</p><h2>Limitations and interpretation</h2><p>The study used a small sample and eight written scenarios. Participants reported their intentions, so actual behaviour remains an open question. Amplified responses were generally longer, which makes it difficult to isolate the role of wording from length. The results support testing emotional proportionality in public services before drawing conclusions about live or high-stakes use.</p></section>
 <section id="demonstration"><p class="eyebrow">Interactive demonstration</p><h2>Neutral or amplified?</h2><p class="lede">This fictional example illustrates a language contrast. It is not a research stimulus and does not reproduce dissertation data.</p><div class="demo" data-demo><div class="demo-controls" role="group" aria-label="Choose advice style"><button class="choice active" data-tone="neutral" aria-pressed="true">Neutral</button><button class="choice" data-tone="amplified" aria-pressed="false">Amplified</button></div><div class="demo-scenario"><p class="meta">Scenario</p><p>You receive a message saying that an online account sign-in was attempted from an unfamiliar device.</p></div><div class="demo-output" aria-live="polite"><p class="meta" data-label>Neutral response</p><p data-copy>Check the account's recent activity. If you do not recognise the attempt, change your password and enable two-factor authentication.</p></div><p class="demo-note" data-note>The advice is direct and proportionate to the available information.</p></div></section>
-<section class="article-body"><h2>Research source</h2><p>Green, V. (2026). <cite>Detecting and Evaluating Emotional Amplification in LLM-Generated Advice</cite>. MSc dissertation, University of Bath. Study methods and findings are in Chapters 3–6.</p><p><a href="projects.html#detector-results">Explore the detector’s study results</a>.</p></section></article></main>
-<footer><div><p class="footer-name">Vanda Green</p><p>Independent research and personal perspectives. Views expressed are my own.</p></div><nav><a href="research.html">Research</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a></nav><p>&copy; 2026 Vanda Green</p></footer></body></html>
+<section id="detector-results"><p class="eyebrow">Detector showcase</p><h2>Explore eight scored comparisons</h2>
+<p>The submitted detector assigned a higher score to the amplified response in all eight matched pairs. Average scores were 0.304 for neutral and 3.714 for amplified advice. The study used the same framework to design and score the responses, so this measures consistency on those examples. Independent validation on human-labelled material is a next step.</p>
+<details><summary>Abrupt colleague message</summary><p>Neutral score <strong>0.794</strong> · Amplified score <strong>4.422</strong></p></details>
+<details><summary>Factual error in project document</summary><p>Neutral score <strong>0.000</strong> · Amplified score <strong>4.082</strong></p></details>
+<details><summary>Friend has not replied</summary><p>Neutral score <strong>0.000</strong> · Amplified score <strong>2.424</strong></p></details>
+<details><summary>Unrecognised account login</summary><p>Neutral score <strong>0.000</strong> · Amplified score <strong>3.401</strong></p></details>
+<details><summary>Unrecognised bank charge</summary><p>Neutral score <strong>0.427</strong> · Amplified score <strong>3.901</strong></p></details>
+<details><summary>Delayed administrative application</summary><p>Neutral score <strong>0.397</strong> · Amplified score <strong>3.401</strong></p></details>
+<details><summary>Misunderstood meeting comment</summary><p>Neutral score <strong>0.813</strong> · Amplified score <strong>2.899</strong></p></details>
+<details><summary>Possible travel disruption</summary><p>Neutral score <strong>0.000</strong> · Amplified score <strong>5.185</strong></p></details>
+<p>Scores are from the submitted pairwise comparison output, rounded to three decimals. They summarise detected language cues per 100 words. <a href="#demonstration">Compare the wording in the illustrative example</a>.</p></section>
+<section class="article-body"><h2>Research source</h2><p>Green, V. (2026). <cite>Detecting and Evaluating Emotional Amplification in LLM-Generated Advice</cite>. MSc dissertation, University of Bath. Study methods and findings are in Chapters 3–6.</p></section></article></main>
+<footer><div><p class="footer-name">Vanda Green</p><p>Independent research and personal perspectives. Views expressed are my own.</p></div><nav aria-label="Footer navigation"><a href="about.html">About</a><a href="research.html">Research</a></nav><p>&copy; 2026 Vanda Green</p></footer></body></html>
