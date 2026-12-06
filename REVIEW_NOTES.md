@@ -1,7 +1,7 @@
 # Website review notes
 This review branch has not been published.
 ## Needed before final publication
-- Final submitted dissertation, to verify exact methods, results, charts, limitations and ethics language.
+- Review the study summary and public detector showcase against the submitted dissertation and pairwise output.
 - Preferred public email address and any verified professional profile URL.
 - Confirmation that the biography is suitable for public release.
 ## Deliberately private

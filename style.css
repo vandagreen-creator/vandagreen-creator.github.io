@@ -483,6 +483,12 @@ footer {
 .notice, .demo { padding: 1rem; background: var(--sage); }
 .notice { border-left: 4px solid var(--gold); }
 .demo { max-width: 48rem; }
+.table-scroll { overflow-x: auto; }
+.results-table { width: 100%; border-collapse: collapse; }
+.results-table caption { text-align: left; font-weight: 600; }
+.results-table th, .results-table td { text-align: left; padding: .5rem; border-bottom: 1px solid var(--sage); }
+#detector-results details { padding: .6rem 0; border-bottom: 1px solid var(--sage); }
+#detector-results summary { cursor: pointer; color: var(--green); }
 .demo-controls { display: flex; flex-wrap: wrap; gap: .5rem; }
 .choice { font: inherit; color: var(--green); background: var(--ivory); border: 1px solid var(--green); padding: .5rem 1rem; cursor: pointer; }
 .choice.active, .button { color: var(--ivory); background: var(--green); }
