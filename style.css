@@ -504,11 +504,11 @@ footer {
 .home-article p { margin-bottom: 0; }
 .home-article {
     display: grid;
-    grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 176px) minmax(0, 1fr);
     align-items: center;
     gap: 1.25rem;
 }
-.home-article img { display: block; width: 100%; height: auto; }
+.home-article img { display: block; width: 100%; max-width: 176px; height: auto; }
 .home-demo .detector-video { margin-bottom: 0; }
 .dissertation-jump {
     display: block;
@@ -537,7 +537,7 @@ footer {
 }
 @media (max-width: 600px) {
     .career-highlights, .home-article { grid-template-columns: 1fr; }
-    .home-article img { max-width: 220px; }
+    .home-article img { max-width: 144px; }
 }
 .lede { font-size: 1.25rem; color: var(--olive); max-width: 68ch; }
 .meta { color: var(--olive); font-size: .95rem; font-weight: 600; }
