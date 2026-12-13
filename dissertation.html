@@ -18,12 +18,20 @@
 
     </header>
 
-<main id="main"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="research.html">Research &amp; Insight</a><span aria-hidden="true">/</span><span aria-current="page">Dissertation results</span></nav><article><header class="article-hero"><p class="eyebrow">MSc Artificial Intelligence · Research overview</p><h1>When AI turns up the emotional volume</h1><p class="lede">Stronger wording made AI-generated advice feel more urgent and pressuring. Participants also trusted it less and said they were less likely to follow it.</p><p class="meta">University of Bath · 2026</p><nav class="page-links" aria-label="On this page"><a href="#findings">Results</a><a href="#methods">Methods</a><a href="#demonstration">Illustrative comparison</a><a href="#detector-results">Scored study example</a></nav></header>
+<main id="main"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="research.html">Research &amp; Insight</a><span aria-hidden="true">/</span><span aria-current="page">Dissertation results</span></nav><article><header class="article-hero"><p class="eyebrow">MSc Artificial Intelligence · Research overview</p><h1>When AI turns up the emotional volume</h1><p class="lede">Stronger wording made AI-generated advice feel more urgent and pressuring. Participants also trusted it less and said they were less likely to follow it.</p><p class="meta">University of Bath · 2026</p><nav class="dissertation-jump" aria-labelledby="jump-heading">
+    <p class="meta" id="jump-heading">On this page</p>
+    <ul>
+        <li><a href="#study">What I studied</a></li>
+        <li><a href="#findings">Findings</a></li>
+        <li><a href="#why-it-matters">Why it matters</a></li>
+        <li><a href="#demonstration">Try the comparison</a></li>
+    </ul>
+</nav></header>
 <section class="article-body">
-<h2>What I studied and why</h2>
+<h2 class="dissertation-section-heading" id="study">What I studied and why</h2>
 <p>I wanted to know whether changing the tone of AI-generated advice could change how people judged it. Across eight everyday scenarios, I compared two versions of broadly the same advice. One used measured language. The other used stronger warnings, more urgent wording and firmer instructions. I called this <em>emotional amplification</em>. Participants rated how urgent the situation seemed, how much pressure they felt, how far they trusted the advice and how likely they said they were to follow it. </p>
 <p>The wider stakes are visible in cases involving different kinds of digital influence. The US Federal Trade Commission found that <a href="https://www.ftc.gov/system/files/documents/cases/d09389_comm_final_opinionpublic.pdf" target="_blank" rel="noopener noreferrer">Cambridge Analytica used deceptive tactics to collect Facebook users’ personal data for voter profiling and targeting</a>. In Myanmar, a <a href="https://about.fb.com/wp-content/uploads/2018/11/bsr-facebook-myanmar-hria_final.pdf" target="_blank" rel="noopener noreferrer">human rights assessment commissioned by Facebook</a> found that the company had fallen short in preventing its platform from being used to incite offline violence. In a case involving automated advice, a Canadian tribunal found that <a href="https://www.thesedonaconference.org/sites/default/files/meeting_paper/Moffet%20v%20AirCanada.pdf" target="_blank" rel="noopener noreferrer">misleading fare information from Air Canada’s chatbot caused a customer financial loss</a>. Those cases involved data misuse, the spread of harmful content and inaccurate advice, respectively. My study isolated a narrower question relevant to anyone evaluating an AI assistant for public use: how much difference could the tone make when the core recommendation stayed broadly the same?</p>
-<h2 id="findings">What changed when the tone intensified</h2>
+<h2 class="dissertation-section-heading" id="findings">What changed when the tone intensified</h2>
 <p>Amplified advice felt more urgent, serious, pressuring and manipulative. Participants also rated it lower for trust, helpfulness, tone appropriateness and intention to follow. Adjusting for frequency of AI use and baseline trust in AI left the overall pattern intact.</p>
 <figure class="research-figure">
     <img src="dissertation-figure-5-1.png" width="1005" height="1170" loading="lazy" alt="Estimated ratings rose for urgency, seriousness, pressure and manipulation, and fell for trust, intention to follow, tone appropriateness and helpfulness. Exact estimates and intervals are in the table below.">
@@ -65,11 +73,11 @@
     </div>
 </details>
 <p>Changes compare amplified with neutral advice. Cohen’s <i>d</i> is calculated from participant-level average ratings. The comments suggested that stronger language could feel justified for practical risks and disproportionate in interpersonal situations.</p>
-<h2 id="methods">How the study worked</h2>
+<h2 class="dissertation-section-heading" id="methods">How the study worked</h2>
 <p>Fifty-five people each rated advice across eight everyday scenarios. Twenty-four saw the neutral versions and 31 saw the stronger versions. Both groups received broadly the same recommendations. This produced 440 ratings across the scenarios.</p>
 <p>Participants used seven-point scales to rate eight aspects of the advice, including urgency, pressure and trust. Twenty-nine also provided substantive written comments.</p>
 <details class="research-table"><summary>Technical methods</summary><p>For each outcome, I fitted a separate linear mixed-effects model with condition and scenario as fixed effects and a participant random intercept to account for repeated ratings from each person.</p></details>
-<h2>Why it matters</h2>
+<h2 class="dissertation-section-heading" id="why-it-matters">Why it matters</h2>
 <h3>AI safety and evaluation</h3>
 <p>Two answers can recommend the same action and make it feel very different. In this study, stronger wording raised perceived urgency and pressure while reducing trust and stated willingness to follow the advice. Evaluators can test for this by comparing responses that offer the same next step and asking whether the wording reflects the evidence, the uncertainty and the time available to act. Human review can help determine whether a strong warning is warranted in context.</p>
 <p>Alongside secure-by-design principles, developers should test whether stronger wording fits the context. Before drafting advice, the system could assess the evidence, the urgency of the situation and the user’s circumstances to decide how strongly to frame the response. A final check before delivery could catch warnings that overstate the risk or downplay a genuine danger.</p>
