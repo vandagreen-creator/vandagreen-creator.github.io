@@ -487,12 +487,13 @@ footer {
 .article-listing p { max-width: 65ch; }
 .career-highlights {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: clamp(1rem, 3vw, 2rem);
     list-style: none;
     padding: 0;
     margin: 1.25rem 0 0;
 }
+.career-highlights h3 { font-size: clamp(1.25rem, 2vw, 1.5rem); }
 .career-highlights li {
     border-top: 1px solid var(--gold);
     padding-top: 1rem;
@@ -534,6 +535,9 @@ footer {
     border-top: 1px solid var(--gold);
     margin-top: 2rem;
     padding-top: 1.5rem;
+}
+@media (max-width: 900px) {
+    .career-highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 600px) {
     .career-highlights, .home-article { grid-template-columns: 1fr; }
